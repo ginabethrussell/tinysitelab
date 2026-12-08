@@ -52,18 +52,6 @@ const Portfolio = React.forwardRef<HTMLElement, React.HTMLProps<HTMLElement>>(
                   className="w-full h-full object-cover object-center"
                 />
               </div>
-
-              {/* Link row – pushed to bottom, aligned right */}
-              <div className="mt-auto flex justify-end">
-                <a
-                  href="https://coachstephaniebuchanan.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-sm font-medium text-orange-600 hover:text-orange-700 transition"
-                >
-                  View Live Site →
-                </a>
-              </div>
             </div>
           </div>
 
@@ -97,18 +85,6 @@ const Portfolio = React.forwardRef<HTMLElement, React.HTMLProps<HTMLElement>>(
                   height={630}
                   className="w-full h-full object-cover object-center"
                 />
-              </div>
-
-              {/* Link row – pushed to bottom, aligned right */}
-              <div className="mt-auto flex justify-end">
-                <a
-                  href="https://momentscapturedbyhannah.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-sm font-medium text-orange-600 hover:text-orange-700 transition"
-                >
-                  View Live Site →
-                </a>
               </div>
             </div>
           </div>
