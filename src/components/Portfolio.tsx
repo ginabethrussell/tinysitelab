@@ -22,7 +22,7 @@ const Portfolio = React.forwardRef<HTMLElement, React.HTMLProps<HTMLElement>>(
 
         <div className="grid gap-8 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 text-left">
           <div className="h-full">
-            <div className="border border-orange-100 rounded-xl p-6 shadow-sm hover:shadow-md transition bg-[#EAF8FB]">
+            <div className="h-full border border-orange-100 rounded-xl p-6 shadow-sm hover:shadow-md transition bg-[#EAF8FB]">
               {/* Title */}
               <h3 className="font-semibold text-lg mb-2 text-[#0C2D48] flex items-center gap-2">
                 <span className="text-orange-500">✨</span>
@@ -45,7 +45,7 @@ const Portfolio = React.forwardRef<HTMLElement, React.HTMLProps<HTMLElement>>(
               {/* Thumbnail */}
               <div className="w-full overflow-hidden rounded-md shadow-md mb-4">
                 <Image
-                  src="https://www.coachstephaniebuchanan.com/og-image.jpg"
+                  src="/coach_stephanie.png"
                   alt="Coach Stephanie website preview"
                   width={1200}
                   height={630}
@@ -57,7 +57,7 @@ const Portfolio = React.forwardRef<HTMLElement, React.HTMLProps<HTMLElement>>(
 
           {/* Moments Captured */}
           <div className="h-full">
-            <div className="border border-orange-100 rounded-xl p-6 shadow-sm hover:shadow-md transition bg-[#EAF8FB]">
+            <div className="h-full border border-orange-100 rounded-xl p-6 shadow-sm hover:shadow-md transition bg-[#EAF8FB]">
               {/* Title */}
               <h3 className="font-semibold text-lg mb-2 text-[#0C2D48] flex items-center gap-2">
                 <span className="text-orange-500">📸</span>
@@ -90,7 +90,7 @@ const Portfolio = React.forwardRef<HTMLElement, React.HTMLProps<HTMLElement>>(
           </div>
           {/* Minister Connect */}
           <div className="h-full">
-            <div className="border border-orange-100 rounded-xl p-6 shadow-sm hover:shadow-md transition bg-[#EAF8FB]">
+            <div className="h-full border border-orange-100 rounded-xl p-6 shadow-sm hover:shadow-md transition bg-[#EAF8FB]">
               {/* Title */}
               <h3 className="font-semibold text-lg mb-2 text-[#0C2D48] flex items-center gap-2">
                 <span className="text-orange-500">⛪</span>

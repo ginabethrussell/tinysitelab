@@ -240,21 +240,6 @@ const Contact = React.forwardRef<HTMLElement, React.HTMLProps<HTMLElement>>(
                 <p className="flex items-center gap-3 py-2 border-b last:border-b-0 border-gray-200">
                   <svg
                     className="h-5 w-5 text-[#4c89aa]"
-                    fill="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path d="M6.62 10.79a15.533 15.533 0 006.59 6.59l2.2-2.2a1 1 0 011.11-.27c1.21.49 2.53.76 3.88.76a1 1 0 011 1v3.5a1 1 0 01-1 1C10.2 21 3 13.8 3 5a1 1 0 011-1H7.5a1 1 0 011 1c0 1.35.26 2.67.76 3.88a1 1 0 01-.27 1.11l-2.37 2.37z" />
-                  </svg>
-                  <a
-                    href="tel:18593795650"
-                    className="hover:underline text-[#0C2D48] hover:text-[#FF5722] transition-colors"
-                  >
-                    (859) 379-5650
-                  </a>
-                </p>
-                <p className="flex items-center gap-3 py-2 border-b last:border-b-0 border-gray-200">
-                  <svg
-                    className="h-5 w-5 text-[#4c89aa]"
                     fill="none"
                     stroke="currentColor"
                     strokeWidth="2"
